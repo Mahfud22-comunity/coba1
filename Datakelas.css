@@ -1,0 +1,70 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    border: 1px solid;
+    width: 300px;   
+    border-radius: 8px;
+    padding: 20px 15px;
+    margin: 40px;
+}
+
+h2{
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.container .txtbox{
+    width: 260px;
+    height: 25px;
+    margin: 5px 0;
+    font-size: 14px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.check{
+    margin: 10px 0;
+}
+
+.check input{
+    margin-left: 30px;
+}
+
+.btn{
+    width: 230px;
+    height: 25px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+    margin: 5px 18px;
+}   
+
+.container .output{
+    width: 260px;
+    margin-top: 20px;
+    border: 2px solid #333;
+
+}
+
+h3{
+    margin-top: 10px;
+    text-align: center;
+}
+
+.kelas{
+    margin:20px;    
+}
+
+hr{
+    margin: 5px 0;
+}
